@@ -1,0 +1,32 @@
+# Build artifacts
+**/*.o
+**/*.s
+src/**/.*.obj
+src/.MYTHOS*.cmd
+src/temp_builds
+
+# Bookmarks / NNUE weights
+*.nnue
+
+# Experience book runtime files
+*.exp
+*.exp.errors
+*.exp.lock
+*.exp.evidence
+*.exp.errors.*
+
+# Backups and scratch
+*.bak
+*.bak_*
+tmp/
+
+# Binaries
+*.exe
+*.dll
+*.a
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
